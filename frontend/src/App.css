@@ -1,0 +1,156 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  padding: 32px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2A2A2A;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* 입력 폼 */
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #CDCED1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.todo-input:focus {
+  border-color: #4B77D8;
+}
+
+/* 버튼 공통 */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-add {
+  background-color: #4B77D8;
+  color: #FFFFFF;
+  padding: 12px 20px;
+  font-weight: 600;
+}
+
+.btn-edit {
+  background-color: #CDCED1;
+  color: #2A2A2A;
+}
+
+.btn-save {
+  background-color: #4B77D8;
+  color: #FFFFFF;
+}
+
+.btn-delete {
+  background-color: #F4D7D7;
+  color: #C0392B;
+}
+
+/* 진행 현황 */
+.status {
+  font-size: 13px;
+  color: #6B6B6B;
+  margin-bottom: 12px;
+}
+
+/* 목록 */
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid #E5E6E8;
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+
+.todo-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4B77D8;
+  cursor: pointer;
+}
+
+.todo-title {
+  flex: 1;
+  font-size: 15px;
+}
+
+/* 완료된 항목 */
+.todo-item.completed .todo-title {
+  text-decoration: line-through;
+  color: #9A9A9A;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #4B77D8;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* 안내 / 상태 메시지 */
+.empty-message,
+.loading {
+  text-align: center;
+  color: #9A9A9A;
+  padding: 24px 0;
+  font-size: 14px;
+}
+
+.error-message {
+  background: #FDECEA;
+  color: #C0392B;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
